@@ -1,0 +1,4 @@
+../Core/Src/ad7992.c:21:19:ad7992_init	1
+../Core/Src/ad7992.c:28:19:ad7992_read	1
+../Core/Src/ad7992.c:47:19:rfout_read	1
+../Core/Src/ad7992.c:53:19:rfin_read	1

@@ -1,0 +1,2 @@
+../Core/Src/internal_adc.c:24:6:ADC_Start_DMA_MultiChannel	4	static
+../Core/Src/internal_adc.c:47:7:ADC_ConvertToVoltage	24	static

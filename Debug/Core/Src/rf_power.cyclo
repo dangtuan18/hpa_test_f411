@@ -1,0 +1,17 @@
+../Core/Src/rf_power.c:44:13:Load_Default_Tables	2
+../Core/Src/rf_power.c:64:13:Expand_Sparse_To_Lookup	8
+../Core/Src/rf_power.c:94:14:Interpolate_Dbm	3
+../Core/Src/rf_power.c:113:5:RF_Power_Init	3
+../Core/Src/rf_power.c:137:7:RF_Power_GetRfInDbm	1
+../Core/Src/rf_power.c:142:7:RF_Power_GetRfOutDbm	1
+../Core/Src/rf_power.c:147:6:RF_Power_SetCalibAll	1
+../Core/Src/rf_power.c:156:6:RF_Power_GetCalibAll	1
+../Core/Src/rf_power.c:161:6:RF_Power_SetWiperData	2
+../Core/Src/rf_power.c:171:6:RF_Power_GetWiperData	2
+../Core/Src/rf_power.c:179:9:RF_Power_IsWipersValid	1
+../Core/Src/rf_power.c:184:6:RF_Power_SetBasicParams	1
+../Core/Src/rf_power.c:191:6:RF_Power_GetBasicParams	1
+../Core/Src/rf_power.c:196:9:RF_Power_IsBasicParamsValid	1
+../Core/Src/rf_power.c:201:5:RF_Power_SaveCalibration	2
+../Core/Src/rf_power.c:208:5:RF_Power_ResetCalibration	2
+../Core/Src/rf_power.c:218:9:RF_Power_IsCalibrated	1

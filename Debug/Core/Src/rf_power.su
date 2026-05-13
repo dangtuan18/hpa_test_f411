@@ -1,0 +1,17 @@
+../Core/Src/rf_power.c:44:13:Load_Default_Tables	16	static
+../Core/Src/rf_power.c:64:13:Expand_Sparse_To_Lookup	40	static
+../Core/Src/rf_power.c:94:14:Interpolate_Dbm	48	static
+../Core/Src/rf_power.c:113:5:RF_Power_Init	8	static
+../Core/Src/rf_power.c:137:7:RF_Power_GetRfInDbm	16	static
+../Core/Src/rf_power.c:142:7:RF_Power_GetRfOutDbm	16	static
+../Core/Src/rf_power.c:147:6:RF_Power_SetCalibAll	16	static
+../Core/Src/rf_power.c:156:6:RF_Power_GetCalibAll	16	static
+../Core/Src/rf_power.c:161:6:RF_Power_SetWiperData	24	static
+../Core/Src/rf_power.c:171:6:RF_Power_GetWiperData	24	static
+../Core/Src/rf_power.c:179:9:RF_Power_IsWipersValid	4	static
+../Core/Src/rf_power.c:184:6:RF_Power_SetBasicParams	24	static
+../Core/Src/rf_power.c:191:6:RF_Power_GetBasicParams	24	static
+../Core/Src/rf_power.c:196:9:RF_Power_IsBasicParamsValid	4	static
+../Core/Src/rf_power.c:201:5:RF_Power_SaveCalibration	8	static
+../Core/Src/rf_power.c:208:5:RF_Power_ResetCalibration	8	static
+../Core/Src/rf_power.c:218:9:RF_Power_IsCalibrated	4	static

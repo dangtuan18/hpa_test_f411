@@ -1,0 +1,5 @@
+../Core/Src/eeprom_emulator.c:138:6:EE_Init	4
+../Core/Src/eeprom_emulator.c:202:10:EE_Capacity	1
+../Core/Src/eeprom_emulator.c:216:6:EE_Format	3
+../Core/Src/eeprom_emulator.c:275:6:EE_Read	3
+../Core/Src/eeprom_emulator.c:304:6:EE_Write	7

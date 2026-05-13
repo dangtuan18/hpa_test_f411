@@ -1,0 +1,2 @@
+../Core/Src/ad5260.c:21:19:AD5260_Write	24	static
+../Core/Src/ad5260.c:35:19:AD5260_Write_Retry	24	static

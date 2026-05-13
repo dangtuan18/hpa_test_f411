@@ -1,0 +1,5 @@
+../Core/Src/eeprom_emulator.c:138:6:EE_Init	24	static
+../Core/Src/eeprom_emulator.c:202:10:EE_Capacity	4	static
+../Core/Src/eeprom_emulator.c:216:6:EE_Format	40	static
+../Core/Src/eeprom_emulator.c:275:6:EE_Read	16	static
+../Core/Src/eeprom_emulator.c:304:6:EE_Write	32	static
